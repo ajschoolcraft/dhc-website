@@ -46,9 +46,9 @@ const speakers: { name: string; title?: string; org?: string; photo: string; pho
   { name: "Jennifer Shannon", title: "Co-Founder & Chief Medical Officer", org: "Glacis Technologies", photo: "/images/speakers/dhc-2026/jennifer-shannon-v4.png", photoPosition: "center 0%", logo: "/images/logos/speakers/glacis.png", logoClass: "h-9 max-w-[140px]" },
   { name: "Laura Kreofsky", title: "MHA, MBA, PMP", org: "Microsoft", photo: "/images/speakers/dhc-2026/laura-kreofsky.png", photoPosition: "40% 0%", logo: "/images/logos/speakers/microsoft.svg", logoClass: "h-8 max-w-[140px]" },
   // Row 7: 3 centered
-  { name: "Andrew Cross", title: "SVP, Northwest Underwriting Manager", org: "Resilience", photo: "/images/speakers/dhc-2026/andrew-cross.png", photoPosition: "center 0%", logo: "/images/logos/speakers/resilience.png", logoClass: "h-8 max-w-[140px]" },
-  { name: "Justin Shattuck", title: "Chief Security Officer", org: "Resilience", photo: "/images/speakers/dhc-2026/justin-shattuck.png", photoPosition: "center 55%", logo: "/images/logos/speakers/resilience.png", logoClass: "h-8 max-w-[140px]" },
-  { name: "Ryan Roberts", title: "Senior Vice President", org: "IMA Financial Group", photo: "/images/speakers/dhc-2026/ryan-roberts.png", photoPosition: "center 15%", logo: "/images/logos/speakers/ima.png", logoClass: "h-12 max-w-[160px]" },
+  { name: "Ryan Roberts", title: "Senior Vice President", org: "IMA Financial Group", photo: "/images/speakers/dhc-2026/andrew-cross.png", photoPosition: "center 0%", logo: "/images/logos/speakers/ima.png", logoClass: "h-12 max-w-[160px]" },
+  { name: "Andrew Cross", title: "SVP, Northwest Underwriting Manager", org: "Resilience", photo: "/images/speakers/dhc-2026/justin-shattuck.png", photoPosition: "center 55%", logo: "/images/logos/speakers/resilience.png", logoClass: "h-8 max-w-[140px]" },
+  { name: "Justin Shattuck", title: "Chief Security Officer", org: "Resilience", photo: "/images/speakers/dhc-2026/ryan-roberts.png", photoPosition: "center 15%", logo: "/images/logos/speakers/resilience.png", logoClass: "h-8 max-w-[140px]" },
 ];
 
 const whyDhc26 = [
