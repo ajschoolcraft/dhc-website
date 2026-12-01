@@ -86,7 +86,7 @@ export function ApplicationForm() {
         : "",
       reduced_fee_interest: form.get("reduced_fee_interest") === "on",
       consent_acknowledged: true,
-      _company_url: form.get("_company_url") as string,
+      _company_url: form.get("_website_feedback") as string,
       _t: formLoadedAt.current,
     };
 
@@ -126,8 +126,8 @@ export function ApplicationForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-10">
       <div aria-hidden="true" className="absolute -left-[9999px] -top-[9999px]">
-        <label htmlFor="_company_url">Company URL</label>
-        <input type="text" id="_company_url" name="_company_url" tabIndex={-1} autoComplete="off" />
+        <label htmlFor="_website_feedback">Feedback</label>
+        <input type="text" id="_website_feedback" name="_website_feedback" tabIndex={-1} autoComplete="off" />
       </div>
       {/* Section 1: Contact Information */}
       <fieldset className="space-y-6">

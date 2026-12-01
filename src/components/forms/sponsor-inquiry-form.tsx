@@ -37,7 +37,7 @@ export function SponsorInquiryForm() {
       phone: form.get("phone") as string,
       sponsor_level_interest: form.get("sponsor_level_interest") as string,
       message: form.get("message") as string,
-      _company_url: form.get("_company_url") as string,
+      _company_url: form.get("_website_feedback") as string,
       _t: formLoadedAt.current,
     };
 
@@ -77,8 +77,8 @@ export function SponsorInquiryForm() {
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
       <div aria-hidden="true" className="absolute -left-[9999px] -top-[9999px]">
-        <label htmlFor="_company_url">Company URL</label>
-        <input type="text" id="_company_url" name="_company_url" tabIndex={-1} autoComplete="off" />
+        <label htmlFor="_website_feedback">Feedback</label>
+        <input type="text" id="_website_feedback" name="_website_feedback" tabIndex={-1} autoComplete="off" />
       </div>
       <div className="grid gap-6 sm:grid-cols-2">
         <Input id="name" name="name" label="Your Name" required />
