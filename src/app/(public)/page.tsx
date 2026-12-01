@@ -11,7 +11,6 @@ const speakers: { name: string; title?: string; org?: string; photo: string; pho
   { name: "Ranjani Ramamurthy", title: "Physician-Engineer & Founder", org: "LLMED.AI", photo: "/images/speakers/dhc-2026/ranjani-ramamurthy.jpg", photoPosition: "center 30%", logo: "/images/logos/speakers/llmed-ai.png" },
   { name: "Zach Boyd", title: "Director of the Office of AI", org: "State of Utah", photo: "/images/speakers/dhc-2026/zach-boyd.jpg", photoPosition: "center 15%", logo: "/images/logos/speakers/utah-ai-transparent.png" },
   // Row 2
-  { name: "Deven McGraw", title: "Chief Regulatory & Privacy Officer", org: "Citizen Health", photo: "/images/speakers/dhc-2026/deven-mcgraw.jpg", photoPosition: "20% 30%", logo: "/images/logos/speakers/citizen-health.png" },
   { name: "Byron Crowe", title: "Chief Medical Officer", org: "doctronic", photo: "/images/speakers/dhc-2026/byron-crowe.png", photoPosition: "center 20%", logo: "/images/logos/speakers/doctronic.png" },
   { name: "Lucia C. Savage", title: "CEO", org: "Savage Healthcare Strategies", photo: "/images/speakers/dhc-2026/lucia2.jpg", photoPosition: "center 5%", logo: "/images/logos/speakers/savage-healthcare.svg", logoClass: "h-10 max-w-[150px]" },
   { name: "René Quashie", title: "VP, Digital Health", org: "Consumer Technology Association", photo: "/images/speakers/dhc-2026/rene-quashie.png", photoPosition: "center 15%", logo: "/images/logos/speakers/cta.png", logoClass: "h-10 max-w-[150px]" },
