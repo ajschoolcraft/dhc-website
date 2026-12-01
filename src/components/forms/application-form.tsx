@@ -335,8 +335,10 @@ export function ApplicationForm() {
               I acknowledge that submitting this application does not guarantee
               attendance. Accepted applicants will receive
               registration details after review. Registration fees may vary by
-              category. DHC may use submitted information for event planning and
-              communications. Applicant information will not be sold.
+              category. All registration fees include applicable Washington
+              State sales tax. DHC may use submitted information for event
+              planning and communications. Applicant information will not be
+              sold.
             </span>
           </label>
         </div>
